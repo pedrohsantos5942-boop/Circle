@@ -1,0 +1,48 @@
+section {
+  margin-bottom: var(--space-5);
+}
+
+h1, h2, h3 {
+  color: var(--color-primary);
+}
+
+form input, form textarea {
+  width: 100%;
+  padding: var(--space-2);
+  margin-bottom: var(--space-2);
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.hero {
+  padding: 20px 100px;
+}
+
+.hero-content {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start; 
+  gap: 30px;
+}
+
+.hero img {
+  width: 40%;
+  height: auto;
+  border-radius: 12px;
+  object-fit: cover;
+}
+
+.hero-text {
+  max-width: 50%;
+}
+
+.hero-text h1 {
+  font-size: 2rem;
+  color: var(--color-dark);
+}
+
+.hero-text p {
+  font-size: 1.1rem;
+  color: var(--color-gray);
+}
+

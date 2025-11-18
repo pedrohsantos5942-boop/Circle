@@ -1,0 +1,52 @@
+button, .btn {
+  background: var(--color-primary);
+  color: white;
+  padding: var(--space-2) var(--space-3);
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: var(--color-secondary);
+}
+
+.card {
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  padding: var(--space-3);
+  margin-bottom: var(--space-3);
+  max-width: 400px;
+  margin-inline: auto; 
+  text-align: center;
+}
+
+.card img {
+  width: 80%;
+  height: auto;
+  border-radius: 10px;
+  margin-bottom: var(--space-2);
+  object-fit: cover;
+}
+
+.alert {
+  background: #f8d7da;
+  color: #842029;
+  padding: var(--space-2);
+  border-radius: 5px;
+  margin-top: var(--space-2);
+}
+
+section h2 {
+  text-align: center;
+  margin-bottom: var(--space-3);
+}
+
+.projects-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--space-3);
+}

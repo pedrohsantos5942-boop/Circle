@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Circle - Conectando Solidariedade</title>
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/style.css">
+  <script defer src="js/templates.js"></script>
+  <script defer src="js/dom.js"></script>
+  <script defer src="js/formValidation.js"></script>
+  <script defer src="js/app.js"></script>
+</head>
+<body>
+  <header class="main-header">
+    <img src="assets/logo.png" alt="Logo da ONG Circle" class="logo">
+    <nav class="main-nav" id="nav">
+      <button class="hamburger" id="menu-btn">☰</button>
+      <ul id="nav-links">
+        <li><a href="#home" data-route="home">Início</a></li>
+        <li><a href="#projects" data-route="projects">Projetos</a></li>
+        <li><a href="#volunteer" data-route="volunteer">Voluntariado</a></li>
+        <li><a href="#donate" data-route="donate">Doações</a></li>
+        <li><a href="#contact" data-route="contact">Contato</a></li>
+      </ul>
+    </nav>
+    <button id="theme-toggle" aria-label="Alternar modo escuro/claro">
+  🌙 Modo Escuro
+</button>
+  </header>
+
+  <main id="app-content" class="app-content"></main>
+
+  <footer class="main-footer">
+    <p>© 2025 Circle - Conectando Solidariedade | Desenvolvido por Pedro Henrique</p>
+  </footer>
+</body>
+</html>
